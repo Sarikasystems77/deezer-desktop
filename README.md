@@ -75,3 +75,4 @@ It is on by default in Settings > Playback. Turn off "Gapless playback" if you p
 Deezer is a trademark of Deezer S.A. Deezer Desktop is an independent Windows client and is not affiliated with, endorsed by, or sponsored by Deezer S.A. Catalog availability, account features, and audio quality tiers are determined by Deezer and may change independently of this app.
 
 <!-- m:119f7dbca7 -->
+
